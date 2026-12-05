@@ -4,7 +4,7 @@
 ![Rank](https://make.fun/badge/news-image-20261205/kampungamanah/news-image-20261205/rank.svg)
 ![Reward](https://make.fun/badge/news-image-20261205/kampungamanah/news-image-20261205/reward.svg)
 
-Bounty: https://make.fun/c/news-image-20261205
+Bounty: [Sum up 5 December's world news in one image](https://make.fun/bounty/news-image-20261205)
 
 One image, one planet, one day. This entry renders the front page of an
 imaginary newspaper — *The World Today* — carrying the stories that
